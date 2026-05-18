@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OPPO India 锁屏 AI 入口 · 4 方向 × 3 帧</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <div class="page-head">
+    <h1>锁屏杂志 · AI 入口探索</h1>
+    <div class="subtitle">4 种交互范式 · 每种 3 帧流程 · 漏斗式承接到 ChatGPT</div>
+    <div class="legend">
+      <b>1. 静态</b> 杂志卡原态
+      <span class="sep"></span>
+      <b>2. 触发</b> OPPO 自有 AI 入口面
+      <span class="sep"></span>
+      <b>3. 承接</b> 我们自家面板 + AI 预热，再跳 ChatGPT
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- ROW A — VISUAL LENS (Pinterest flow)         -->
+  <!-- ============================================ -->
+  <section class="flow-row">
+    <div class="row-label">
+      <span class="tag">A</span>
+      <h3>视觉 Lens</h3>
+      <span class="sub">Pinterest 范式 · 指物即问</span>
+      <span class="blurb">点击 ✦ Lens 图标 → 端侧识别到的物体开始发光 → 点击其中一个 → 弹出我们的承接面板（含识别结果 + AI 预热文案）→ "Continue in ChatGPT" 跳深度对话。跳过去的都是已被预热的高意图用户。</span>
+    </div>
+
+    <div class="frames">
+      <!-- A1 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">1</span><b>静态 · Lens 图标安静停在角落</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-a">
+            <div class="ls-bg" style="background-image: url('images/04.jpg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sparkle-fab" title="Visual Lens">✦</div>
+            <div class="mag-info">
+              <div class="mag-tag-row">
+                <span class="mag-tag muted">TRAVEL</span>
+                <span class="mag-source">Condé Nast Traveler</span>
+              </div>
+              <div class="mag-title">Garden of Dreams: Hidden Greenhouses of Singapore</div>
+              <div class="mag-desc">Inside the Lion City's quietest botanical sanctuaries.</div>
+              <div class="mag-actionbar">
+                <button class="btn-pill-ghost">View More</button>
+                <div style="flex:1"></div>
+                <span class="like-stat"><span class="heart">♡</span> 1.8K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">右上角一个低调的 <span class="accent">✦ Lens</span> 图标。图片自己说话，不加 AI 噪音。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- A2 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">2</span><b>Lens 模式 · 物体发光可点</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-a">
+            <div class="ls-bg" style="background-image: url('images/04.jpg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sparkle-fab active" title="Visual Lens active">✦</div>
+            <div class="lens-status"><span class="dot"></span>Lens mode · tap a glowing object</div>
+            <div class="glow-spot" style="top: 360px; left: 90px;"></div>
+            <div class="glow-spot" style="top: 480px; left: 230px;"></div>
+            <div class="glow-spot selected" style="top: 280px; left: 250px;"></div>
+            <div class="mag-info dim">
+              <div class="mag-tag-row">
+                <span class="mag-tag muted">TRAVEL</span>
+                <span class="mag-source">Condé Nast Traveler</span>
+              </div>
+              <div class="mag-title">Garden of Dreams: Hidden Greenhouses of Singapore</div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">用户点了 ✦，端侧识别出 3 个物体开始脉冲发光。其中一个<span class="accent">更亮</span>——是用户正要点的兰花。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- A3 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">3</span><b>承接面板 · 上下文 → 跳 ChatGPT</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-a">
+            <div class="ls-bg" style="background-image: url('images/04.jpg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sheet-dim"></div>
+            <div class="bridge">
+              <div class="handle-bar"></div>
+              <div class="bridge-head">
+                <span class="companion-tag">✦ OPPO AI Companion</span>
+                <span class="conf">98% match</span>
+                <span class="close">×</span>
+              </div>
+              <div class="ctx-row">
+                <div class="thumb" style="background-image: url('images/04.jpg');"></div>
+                <div class="info">
+                  <div class="label">Vanda Miss Joaquim</div>
+                  <div class="meta">Singapore's national flower · Orchid family</div>
+                </div>
+              </div>
+              <div class="teaser">
+                A natural hybrid created in 1893 by Agnes Joaquim, chosen as Singapore's national flower in 1981 for its resilience and year-round bloom<span class="ai-typing-cursor"></span>
+                <div class="teaser-source">From Wikipedia · National Parks Board · 3 sources</div>
+              </div>
+              <div class="bridge-chips">
+                <span class="chip ai-chip">Where can I see it?</span>
+                <span class="chip ai-chip">Care tips</span>
+                <span class="chip ai-chip">More like this</span>
+              </div>
+              <button class="cgpt-jump">
+                <span class="cgpt-mark">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3.5c-.4 1.5-1.5 2.6-3 3 .4.1.7.3 1 .5l-.5 3.5 3-1.5L15 10.5l-.5-3.5c.3-.2.6-.4 1-.5-1.5-.4-2.6-1.5-3-3-.1.4-.3.6-.5 1zM7 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM18 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM12 15c-.4 1.5-1.5 2.6-3 3 1.5.4 2.6 1.5 3 3 .4-1.5 1.5-2.6 3-3-1.5-.4-2.6-1.5-3-3z" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="copy">
+                  <span class="t1">Continue in ChatGPT</span>
+                  <span class="t2">Open with full context · GPT-4 free for 5 questions</span>
+                </span>
+                <span class="go-arrow">→</span>
+              </button>
+              <div class="bridge-secondary">
+                <a href="#">Save to album</a>
+                <a href="#">Find similar wallpapers</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">我们自家面板：<span class="accent">识别结果 + AI 预热文案</span> + 引导式追问 chips。<span class="accent">"Continue in ChatGPT"</span> 送过去的全是被预热过的精准用户——转化更高、点击单价更值钱。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ROW B — TITLE-ANCHORED PILL                  -->
+  <!-- ============================================ -->
+  <section class="flow-row">
+    <div class="row-label">
+      <span class="tag">B</span>
+      <h3>标题旁 AI Pill</h3>
+      <span class="sub">Arc Browse for Me + Perplexity 范式</span>
+      <span class="blurb">标题旁挂一个玻璃质感的 "✦ Tell me more"。点击 → 流式展开 AI 摘要 + 追问 chips → 点一个 chip → 承接面板预载好用户选的问题 → 跳 ChatGPT 看长答案。</span>
+    </div>
+
+    <div class="frames">
+      <!-- B1 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">1</span><b>静态 · Pill 锚定在标题旁</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-b">
+            <div class="ls-bg" style="background-image: url('images/03.jpeg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="mag-info">
+              <div class="mag-tag-row">
+                <span class="mag-tag">TRENDING</span>
+                <span class="mag-source">The Atlantic · Science</span>
+              </div>
+              <div class="mag-title">
+                False Memories: How&nbsp;Your Brain Lies<span class="title-pill"><span class="sparkle">✦</span> Tell me more</span>
+              </div>
+              <div class="mag-desc">Neuroscientists keep finding that our most vivid memories are also our most reconstructed.</div>
+              <div class="mag-actionbar">
+                <button class="btn-pill-ghost">View More</button>
+                <div style="flex:1"></div>
+                <span class="like-stat"><span class="heart">♡</span> 4.2K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">Pill 小且锚在标题文字旁。<span class="accent">永远不会浮在图片上遮挡内容。</span></div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- B2 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">2</span><b>摘要面板 · TLDR + 追问 chips</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-b">
+            <div class="ls-bg" style="background-image: url('images/03.jpeg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sheet-dim"></div>
+            <div class="sheet" style="z-index: 80;">
+              <div class="handle-bar"></div>
+              <div class="sheet-title">
+                <span class="ai-tag">✦ AI Summary</span>
+                <span>False Memories</span>
+              </div>
+              <div class="ai-source-row">
+                <div class="logo-stack">
+                  <span class="logo-dot a">A</span>
+                  <span class="logo-dot g">N</span>
+                  <span class="logo-dot b">B</span>
+                </div>
+                <span>Synthesized from The Atlantic, Nature, BBC Future</span>
+              </div>
+              <ul class="tldr-list">
+                <li><b>Reconstruction, not playback.</b> Each recall rewrites the memory — reconsolidation.</li>
+                <li><b>Emotion amplifies error.</b> Vivid "flashbulb" memories are confidently wrong ~40% of the time.</li>
+                <li><b>Suggestion implants details.</b> Loftus's studies showed up to 25% of subjects accepted invented events.</li>
+              </ul>
+              <div class="followup-chips">
+                <span class="chip ai-chip">Can implanted memories be undone?</span>
+                <span class="chip ai-chip">How common is this?</span>
+                <span class="chip ai-chip">Show me related studies</span>
+              </div>
+              <div class="dive-row">
+                <span>3 sources · 5s generation</span>
+                <a href="#">Continue →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">用户挑了一个 chip——<span class="accent">"Can implanted memories be undone?"</span>——这就是漏斗的高意图信号。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- B3 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">3</span><b>承接面板 · 问题回显 → 跳 ChatGPT</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-b">
+            <div class="ls-bg" style="background-image: url('images/03.jpeg');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sheet-dim"></div>
+            <div class="bridge">
+              <div class="handle-bar"></div>
+              <div class="bridge-head">
+                <span class="companion-tag">✦ OPPO AI Companion</span>
+                <span class="close">×</span>
+              </div>
+              <div class="q-echo">
+                <span class="q-mark">?</span>
+                <span>Can implanted memories be undone?</span>
+              </div>
+              <div class="teaser">
+                Short answer — sometimes. Reconsolidation therapy (recall-then-disrupt) has weakened false memories in controlled studies, but the effect is fragile and the science remains contested<span class="ai-typing-cursor"></span>
+                <div class="teaser-source">From Nature, The Atlantic, Frontiers in Psychology</div>
+              </div>
+              <button class="cgpt-jump">
+                <span class="cgpt-mark">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3.5c-.4 1.5-1.5 2.6-3 3 .4.1.7.3 1 .5l-.5 3.5 3-1.5L15 10.5l-.5-3.5c.3-.2.6-.4 1-.5-1.5-.4-2.6-1.5-3-3-.1.4-.3.6-.5 1zM7 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM18 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM12 15c-.4 1.5-1.5 2.6-3 3 1.5.4 2.6 1.5 3 3 .4-1.5 1.5-2.6 3-3-1.5-.4-2.6-1.5-3-3z" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="copy">
+                  <span class="t1">Continue in ChatGPT</span>
+                  <span class="t2">Get the full answer · Question + summary pre-loaded</span>
+                </span>
+                <span class="go-arrow">→</span>
+              </button>
+              <div class="bridge-secondary">
+                <a href="#">Save question</a>
+                <a href="#">Read source articles</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">问题 + 两行 AI 预热内容会预载到 ChatGPT。<span class="accent">用户跳过去时已经被预热好了。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ROW C — HOLD-TO-INQUIRE                      -->
+  <!-- ============================================ -->
+  <section class="flow-row">
+    <div class="row-label">
+      <span class="tag">C</span>
+      <h3>长按手势调用</h3>
+      <span class="sub">Circle to Search 范式改造</span>
+      <span class="blurb">锁屏页面极简，0 AI 视觉噪音。长按底部 home 条 → 画面冻结 + Ask / Search 双按钮悬浮 → 点 Ask → 承接面板带上图 + 问题 + AI 预热 → 跳 ChatGPT。</span>
+    </div>
+
+    <div class="frames">
+      <!-- C1 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">1</span><b>极简静态 · 首次使用提示</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-c">
+            <div class="ls-bg" style="background-image: url('images/01.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="mag-info">
+              <div class="mag-tag-row">
+                <span class="mag-tag muted">NATURE</span>
+                <span class="mag-source">BBC Earth</span>
+              </div>
+              <div class="mag-title">Sunset Migration: A Wetland's Hour of Wings</div>
+              <div class="mag-desc">Across India's coastal wetlands, thousands of waders begin their evening flight south.</div>
+              <div class="mag-actionbar">
+                <button class="btn-pill-ghost">View More</button>
+                <div style="flex:1"></div>
+                <span class="like-stat"><span class="heart">♡</span> 3.1K</span>
+              </div>
+            </div>
+            <div class="gesture-hint"><span class="key">Hold</span><span>the home bar to ask AI</span></div>
+          </div>
+        </div>
+        <div class="frame-caption">页面上完全看不到 AI 元素。<span class="accent">首次使用时弹一次提示</span>教会用户长按手势，之后不再出现。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- C2 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">2</span><b>画面冻结 · Ask / Search 双按钮</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-c">
+            <div class="ls-bg" style="background-image: url('images/01.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="cts-frame">
+              <div class="cts-dim"></div>
+              <div class="cts-caption">Hold detected · screen frozen<span class="small">Powered by OPPO AI Companion</span></div>
+              <div class="cts-floating">
+                <button class="cts-btn primary"><span class="ic">✦</span> Ask</button>
+                <button class="cts-btn ghost"><span class="ic">⌕</span> Search image</button>
+              </div>
+              <div class="cts-searchbar">
+                <span class="ic"></span>
+                <span>What kind of birds are these and where are they going?</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">彩色描边借鉴 Circle to Search。<span class="accent">点 "Ask" 走我们的承接面板</span>，不是直接跳 ChatGPT。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- C3 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">3</span><b>承接面板 · 图 + 问题 → 跳 ChatGPT</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-c">
+            <div class="ls-bg" style="background-image: url('images/01.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sheet-dim"></div>
+            <div class="bridge">
+              <div class="handle-bar"></div>
+              <div class="bridge-head">
+                <span class="companion-tag">✦ OPPO AI Companion</span>
+                <span class="close">×</span>
+              </div>
+              <div class="ctx-row">
+                <div class="thumb" style="background-image: url('images/01.png');"></div>
+                <div class="info">
+                  <div class="label">Asian openbill storks</div>
+                  <div class="meta">Wintering migration · Coastal India</div>
+                </div>
+              </div>
+              <div class="q-echo">
+                <span class="q-mark">?</span>
+                <span>What are these birds and where are they migrating?</span>
+              </div>
+              <div class="teaser">
+                Asian openbill storks (Anastomus oscitans) — large wading birds that winter across South Asia's wetlands. The flocks shown likely cross from Bhutan and Bangladesh toward the Eastern Ghats<span class="ai-typing-cursor"></span>
+                <div class="teaser-source">From eBird, BBC Earth, BirdLife International</div>
+              </div>
+              <button class="cgpt-jump">
+                <span class="cgpt-mark">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3.5c-.4 1.5-1.5 2.6-3 3 .4.1.7.3 1 .5l-.5 3.5 3-1.5L15 10.5l-.5-3.5c.3-.2.6-.4 1-.5-1.5-.4-2.6-1.5-3-3-.1.4-.3.6-.5 1zM7 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM18 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM12 15c-.4 1.5-1.5 2.6-3 3 1.5.4 2.6 1.5 3 3 .4-1.5 1.5-2.6 3-3-1.5-.4-2.6-1.5-3-3z" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="copy">
+                  <span class="t1">Continue in ChatGPT</span>
+                  <span class="t2">Image + question + teaser passed in · 1 tap to chat</span>
+                </span>
+                <span class="go-arrow">→</span>
+              </button>
+              <div class="bridge-secondary">
+                <a href="#">Try Google Lens instead</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">图像识别 + 问题改写后一起发给 ChatGPT。<span class="accent">多模态高质量漏斗</span>，给 OpenAI 的上下文最完整。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ROW D — STACKED-SOURCE INLINE                -->
+  <!-- ============================================ -->
+  <section class="flow-row">
+    <div class="row-label">
+      <span class="tag">D</span>
+      <h3>多源 Logo + 内联展开</h3>
+      <span class="sub">Google Discover AI 摘要范式</span>
+      <span class="blurb">卡片本身就显示 3 行 AI 摘要 + 3 个堆叠媒体 logo。Show more → 卡片原地展开 + 追问 chips → 点 chip → 承接面板带上问题 + AI 预热 → 跳 ChatGPT。</span>
+    </div>
+
+    <div class="frames">
+      <!-- D1 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">1</span><b>静态 · 3 行 AI 摘要预览</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-d">
+            <div class="ls-bg" style="background-image: url('images/09.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="d-card">
+              <div class="head">
+                <div class="logo-stack">
+                  <span class="logo-dot r">R</span>
+                  <span class="logo-dot g">G</span>
+                  <span class="logo-dot n">N</span>
+                </div>
+                <span class="src">Reuters · The Guardian · NatGeo</span>
+                <span class="ai-tag">✦ AI</span>
+              </div>
+              <h3>Climate's Quiet Effect on Bird Populations</h3>
+              <div class="preview clamp">Across the Northern Hemisphere, mute swans and other waterfowl are arriving on wintering grounds two to three weeks later than a decade ago. New satellite-tracking data suggest a feedback loop between warmer river deltas and shifting migration corridors.</div>
+              <div class="expand-row">
+                <span class="showmore">Show more ▾</span>
+                <span class="like-stat"><span class="heart">♡</span> 2.4K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">AI 摘要<span class="accent">直接长在卡片上</span>。3 个堆叠的媒体 logo 在任何点击发生之前就建立了信任感。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- D2 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">2</span><b>内联展开 · 追问 chips 出现</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-d">
+            <div class="ls-bg" style="background-image: url('images/09.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="d-card" style="bottom: 28px;">
+              <div class="head">
+                <div class="logo-stack">
+                  <span class="logo-dot r">R</span>
+                  <span class="logo-dot g">G</span>
+                  <span class="logo-dot n">N</span>
+                </div>
+                <span class="src">Reuters · The Guardian · NatGeo</span>
+                <span class="ai-tag">✦ AI</span>
+              </div>
+              <h3>Climate's Quiet Effect on Bird Populations</h3>
+              <div class="preview">Across the Northern Hemisphere, mute swans and other waterfowl are arriving on wintering grounds two to three weeks later than a decade ago. New satellite-tracking data suggest a feedback loop between warmer river deltas and shifting migration corridors — with consequences for wetland ecosystems from Iceland to the Punjab.</div>
+              <div class="chip-row">
+                <span class="chip ai-chip">Where is this happening?</span>
+                <span class="chip ai-chip">What changes for the birds?</span>
+                <span class="chip ai-chip">Save to read later</span>
+              </div>
+              <div class="dive">
+                <span>3 sources · updated 12 min ago</span>
+                <a href="#">Read on Reuters →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">卡片原地长大，3 个追问 chips 浮现——<span class="accent">不弹层、不跳页</span>。视觉占用比底部 sheet 更轻。</div>
+      </div>
+
+      <div class="frame-arrow">→</div>
+
+      <!-- D3 -->
+      <div class="frame">
+        <div class="frame-step"><span class="num">3</span><b>承接面板 · chip → 跳 ChatGPT</b></div>
+        <div class="phone-wrapper">
+          <div class="phone dir-d">
+            <div class="ls-bg" style="background-image: url('images/09.png');"></div>
+            <div class="status-bar"><span>9:41</span><span class="right"><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-dot"></span><span class="icon-line"></span></span></div>
+            <div class="sheet-dim"></div>
+            <div class="bridge">
+              <div class="handle-bar"></div>
+              <div class="bridge-head">
+                <span class="companion-tag">✦ OPPO AI Companion</span>
+                <span class="close">×</span>
+              </div>
+              <div class="q-echo">
+                <span class="q-mark">?</span>
+                <span>Where is this happening?</span>
+              </div>
+              <div class="teaser">
+                Strongest signals are in Iceland's river deltas, Norway's Vestfjord, and India's Punjab wetlands — places where winter air temperatures have warmed by 1.5–2°C since 2000<span class="ai-typing-cursor"></span>
+                <div class="teaser-source">From Reuters, The Guardian, NatGeo · 3 sources</div>
+              </div>
+              <div class="bridge-chips">
+                <span class="chip ai-chip">Show me on a map</span>
+                <span class="chip ai-chip">Which species are affected most?</span>
+                <span class="chip ai-chip">What can be done?</span>
+              </div>
+              <button class="cgpt-jump">
+                <span class="cgpt-mark">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 3.5c-.4 1.5-1.5 2.6-3 3 .4.1.7.3 1 .5l-.5 3.5 3-1.5L15 10.5l-.5-3.5c.3-.2.6-.4 1-.5-1.5-.4-2.6-1.5-3-3-.1.4-.3.6-.5 1zM7 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM18 12c-1.7-.5-2.6-1.4-3-3-.4 1.6-1.3 2.5-3 3 1.7.5 2.6 1.4 3 3 .4-1.6 1.3-2.5 3-3zM12 15c-.4 1.5-1.5 2.6-3 3 1.5.4 2.6 1.5 3 3 .4-1.5 1.5-2.6 3-3-1.5-.4-2.6-1.5-3-3z" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="copy">
+                  <span class="t1">Continue in ChatGPT</span>
+                  <span class="t2">Pre-loaded with question + 3 sources</span>
+                </span>
+                <span class="go-arrow">→</span>
+              </button>
+              <div class="bridge-secondary">
+                <a href="#">Open source article</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-caption">chip 的文字直接变成预设问题。<span class="accent">上下文最饱满的交接</span>——用户已经自己挑好了切入角度。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- COMPARISON TABLE                              -->
+  <!-- ============================================ -->
+  <section class="compare">
+    <h2>一句话对比 · CN 评审用</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 16%">方向</th>
+          <th style="width: 22%">本质</th>
+          <th style="width: 22%">最适合的场景</th>
+          <th style="width: 20%">主要风险</th>
+          <th style="width: 20%">为什么这能给 ChatGPT 带高价值流量</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tagcell">A</span>视觉 Lens</td>
+          <td>图片本身就是菜单——点 ✦、物体发光、点一个 → 承接面板。</td>
+          <td>图片信息浓的卡片（旅行、时尚、美食），用户会想"这是什么"。</td>
+          <td class="risk">端侧识别准确率 &lt; 75% 时，发光机制会让人觉得 App 坏了。</td>
+          <td class="convert">面板里直接呈现<b>识别结果</b>——用户答案已经成型 30%，去 ChatGPT 是确认/深挖，不是从零问。</td>
+        </tr>
+        <tr>
+          <td><span class="tagcell">B</span>标题旁 AI Pill</td>
+          <td>好奇心挂在标题旁 → 流式 TLDR → chip → 承接面板带上用户选的问题。</td>
+          <td>编辑式/解释类标题，用户想要"详细讲讲"而不是看图。</td>
+          <td class="risk">突发新闻绝不可用（参考 Apple News BBC 事件）。</td>
+          <td class="convert">用户<b>自己挑了问题</b>——整个漏斗里意图信号最强的一环。</td>
+        </tr>
+        <tr>
+          <td><span class="tagcell">C</span>长按手势调用</td>
+          <td>页面 0 AI 元素。长按 home 条 → Ask/Search → 承接面板。</td>
+          <td>视觉极致克制的卡片；进阶用户；可作为后期推出的形态。</td>
+          <td class="risk">发现性差，大部分用户根本找不到这个手势。</td>
+          <td class="convert"><b>图 + 文</b>一起给 ChatGPT 多模态上下文——是 4 个方向里给 OpenAI 信息最饱满的。</td>
+        </tr>
+        <tr>
+          <td><span class="tagcell">D</span>多源 Logo + 内联展开</td>
+          <td>卡片直接显示 AI 摘要 + 来源；原地展开 → 承接面板。</td>
+          <td>多家媒体共同报道的新闻/文化议题，信任感是关键。</td>
+          <td class="risk">卡片视觉重量增加，会和图片本身争夺视觉优先级。</td>
+          <td class="convert">3 家媒体 logo = 信任资本。承接面板把<b>经过验证的来源</b>一起带给 ChatGPT。</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="foot">OPPO India 锁屏杂志 · AI 入口 Mockup · v0.2 · 4 方向 × 3 帧 · 2026 年 5 月</div>
+
+  <script src="js/interactions.js"></script>
+</body>
+</html>

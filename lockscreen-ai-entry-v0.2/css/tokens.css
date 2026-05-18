@@ -1,0 +1,71 @@
+:root {
+  /* === ColorOS Brand === */
+  --primary: #0080FF;
+  --primary-dark: #1A8CFF;
+  --trending: #EB3B2F;
+
+  /* === Text on dark background (lockscreen content) === */
+  --text-on-color-100: #FFFFFF;
+  --text-on-color-90: #FFFFFFE6;
+  --text-on-color-72: #FFFFFFB8;
+  --text-on-color-54: #FFFFFF8A;
+  --text-on-color-40: #FFFFFF66;
+  --text-on-color-30: #FFFFFF4D;
+  --text-on-color-15: #FFFFFF26;
+
+  /* === Surface (sheet / overlay) === */
+  --sheet-bg: #16161A;
+  --sheet-elevated: #1F1F23;
+  --tag-bg: #FFFFFF1A;
+  --tag-bg-strong: #FFFFFF26;
+  --divider: #FFFFFF1A;
+  --dim-overlay: #0008;
+
+  /* === Light surface (Direction D inline expand) === */
+  --light-surface: #FFFFFFF2;
+  --light-text-primary: #1A1A1ACC;
+  --light-text-secondary: #1A1A1A99;
+  --light-text-tertiary: #1A1A1A66;
+
+  /* === Gradient masks === */
+  --grad-top: linear-gradient(to bottom, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0) 100%);
+  --grad-bottom: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.42) 50%, rgba(0,0,0,0.74) 100%);
+
+  /* === Radius === */
+  --radius-xs: 4px;
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+  --radius-xl: 20px;
+  --radius-xxl: 24px;
+  --radius-xxxxl: 32px;
+  --radius-full: 999px;
+
+  /* === Spacing === */
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 32px;
+
+  /* === Type === */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fz-h1: 24px;
+  --lh-h1: 30px;
+  --fz-body: 14px;
+  --lh-body: 20px;
+  --fz-caption: 12px;
+  --lh-caption: 16px;
+  --fz-small: 11px;
+
+  /* === Glass / Frosted === */
+  --glass-bg: rgba(255,255,255,0.14);
+  --glass-border: rgba(255,255,255,0.22);
+  --glass-blur: blur(18px) saturate(180%);
+
+  /* === Liked === */
+  --liked-red: #FF4757;
+
+  /* === Pulse / Glow === */
+  --glow-color: rgba(255,255,255,0.85);
+  --glow-shadow: 0 0 12px rgba(255,255,255,0.7), 0 0 28px rgba(140,200,255,0.55);
+}
